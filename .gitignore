@@ -1,0 +1,33 @@
+# Local credentials
+config.json
+.env
+.env.*
+.venv/
+
+# Generated artifacts and runtime state
+artifacts/chroma_playbook/
+artifacts/backups/
+.deepeval/
+
+# Notebook and Python cache files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Operating-system and editor files
+.DS_Store
+.vscode/
+.idea/
